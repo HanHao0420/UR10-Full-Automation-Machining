@@ -1,0 +1,22 @@
+ Program
+   Robot Program
+     set_tcp(p[0, 0, 0, 0, 0, 0])
+     MoveJ
+       Waypoint_1
+       Waypoint_2
+     MoveL
+       Waypoint_9
+       Popup: Pick manually!
+       'pick'
+       Waypoint_6
+     MoveJ
+       Waypoint_4
+     MoveL
+       Waypoint_5
+       Popup: Place
+       Waypoint_3
+     MoveJ
+       Waypoint_8
+       'op1 press'
+       Waypoint_1
+       Halt

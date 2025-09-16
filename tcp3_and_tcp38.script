@@ -1,0 +1,31 @@
+def tcp3_and_tcp38():
+  step_count_c3a4dfa0_f9a3_4d72_afc3_47bbbe10a5c7 = 0
+  thread Step_Counter_Thread_91ec5984_ffd2_44e1_8fb6_e5e531095891():
+    while (True):
+      step_count_c3a4dfa0_f9a3_4d72_afc3_47bbbe10a5c7 = step_count_c3a4dfa0_f9a3_4d72_afc3_47bbbe10a5c7 + 1
+      sync()
+    end
+  end
+  run Step_Counter_Thread_91ec5984_ffd2_44e1_8fb6_e5e531095891()
+  set_tool_voltage(0)
+  set_safety_mode_transition_hardness(0)
+  set_gravity([0.0, 0.0, 9.82])
+  set_tcp(p[-1.4000000000000001E-4,0.12516,0.15418,-1.212,-1.2078,-1.2129])
+  set_payload(3.0, [0.0, 0.0, 0.15])
+  set_standard_analog_input_domain(0, 1)
+  set_standard_analog_input_domain(1, 1)
+  set_tool_analog_input_domain(0, 1)
+  set_tool_analog_input_domain(1, 1)
+  set_analog_outputdomain(0, 1)
+  set_analog_outputdomain(1, 1)
+  set_input_actions_to_default()
+  while (True):
+    $ 1 "Robot Program"
+    $ 2 "Set"
+    set_tcp(p[-1.4000000000000001E-4,0.12516,0.15418,-1.212,-1.2078,-1.2129])
+    $ 3 "Set"
+    set_tcp(p[-2.9E-4,0.1196,0.15393,-1.212,-1.2078,-1.2129])
+    $ 4 "Halt"
+    halt
+  end
+end

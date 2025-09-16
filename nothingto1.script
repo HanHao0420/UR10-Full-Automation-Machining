@@ -1,0 +1,47 @@
+def nothingto1():
+  step_count_8c55eb1d_f100_43b7_80e2_c4758bd5dd1c = 0
+  thread Step_Counter_Thread_82e14130_329e_4777_a42b_84c5d6be7bba():
+    while (True):
+      step_count_8c55eb1d_f100_43b7_80e2_c4758bd5dd1c = step_count_8c55eb1d_f100_43b7_80e2_c4758bd5dd1c + 1
+      sync()
+    end
+  end
+  run Step_Counter_Thread_82e14130_329e_4777_a42b_84c5d6be7bba()
+  set_standard_analog_input_domain(0, 1)
+  set_standard_analog_input_domain(1, 1)
+  set_tool_analog_input_domain(0, 1)
+  set_tool_analog_input_domain(1, 1)
+  set_analog_outputdomain(0, 1)
+  set_analog_outputdomain(1, 1)
+  set_input_actions_to_default()
+  set_safety_mode_transition_hardness(0)
+  set_tcp(p[0.0,0.0,0.0,0.0,0.0,0.0])
+  set_payload(3.0, [0.0, 0.0, 0.15])
+  set_tool_voltage(0)
+  set_gravity([0.0, 0.0, 9.82])
+  while (True):
+    $ 1 "Robot Program"
+    $ 2 "MoveJ"
+    $ 3 "Waypoint_9" "breakAfter"
+    movej(get_inverse_kin(p[.664885196535, -.155653687376, .623538831326, -1.208492756197, 1.204628918965, -1.195107552063], qnear=[0.0, -1.5707963267948966, -1.5707963267948966, -3.141592653589793, -1.5707963267948966, 3.141592653589793]), a=1.3962634015954636, v=0.5235987755982988)
+    $ 4 "MoveJ"
+    $ 5 "Waypoint_5" "breakAfter"
+    movej(get_inverse_kin(p[1.072461512124, -.145792221742, .710348629171, .001020345322, -.002193150861, -1.573993457114], qnear=[0.01176738552749157, -2.247291866933004, -0.8685458342181605, -1.59473163286318, -1.5847561995135706, 3.117298126220703]), a=1.3962634015954636, v=0.5235987755982988)
+    $ 6 "MoveL"
+    $ 7 "Waypoint_6" "breakAfter"
+    movel(p[1.072529469934, -.145791189012, .753183277198, .000879526733, -.002147710835, -1.574062540524], a=1.2, v=0.015)
+    $ 8 "Popup: qqq"
+    popup("qqq", "Message", False, False, blocking=True)
+    $ 9 "Waypoint_7" "breakAfter"
+    movel(p[1.073360000000, -.145690000000, .753350000000, .001000000000, -.009000000000, -1.574000000000], a=1.2, v=0.015)
+    $ 10 "Waypoint_10" "breakAfter"
+    movel(p[.974380000000, -.145690000000, .753350000000, .001000000000, -.009000000000, -1.574000000000], a=1.2, v=0.015)
+    $ 11 "MoveJ"
+    $ 12 "Waypoint_11" "breakAfter"
+    movej(get_inverse_kin(p[.632249643574, -.145661049683, .753339880217, .001019202084, -.008979508921, -1.574021429225], qnear=[0.01599706895649433, -1.484877888356344, -1.7912495771991175, -1.4302147070514124, -1.581881348286764, 3.110673427581787]), a=1.3962634015954636, v=1.0471975511965976)
+    $ 13 "Waypoint_9" "breakAfter"
+    movej(get_inverse_kin(p[.664885196535, -.155653687376, .623538831326, -1.208492756197, 1.204628918965, -1.195107552063], qnear=[0.0, -1.5707963267948966, -1.5707963267948966, -3.141592653589793, -1.5707963267948966, 3.141592653589793]), a=1.3962634015954636, v=1.0471975511965976)
+    $ 14 "Halt"
+    halt
+  end
+end
